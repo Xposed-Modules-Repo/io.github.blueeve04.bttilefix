@@ -27,16 +27,34 @@ HyperOS 3/4 系统界面组件（`miui.systemui.plugin`）的二级详情面板�
 - 2.0.3（versionCode 10）：界面增加作者信息（BlueEve + GitHub 主页 + 头像）；图标调整（蓝牙缩小、右下角笔形标记）。
 - 2.0.2（versionCode 9）：包名改为 `io.github.blueeve04.bttilefix`；静态类替换；修复 ART 拒绝加载可写 dex 的问题。
 - 2.0.1（versionCode 8）：静态类替换首次可用版本。
+- 
+## 作者
+
+<table>
+  <tr>
+    <td width="80" valign="middle">
+      <img src="https://github.com/BlueEve04.png" width="80" height="80" alt="BlueEve" />
+    </td>
+    <td valign="middle">
+      <strong>BlueEve</strong><br/>
+      <a href="https://github.com/BlueEve04">https://github.com/BlueEve04</a>
+    </td>
+  </tr>
+</table>
 
 ## 致谢
 
-![Mari0us](https://github.com/BlueEve04/fix-miui-bt-bigtiles/raw/main/Mari0us.jpg)
-
-感谢 **Mari0us** 的反馈与建议：<https://www.coolapk.com/feed/68806312?s=OTAyYTQwMWIxYTI1MDJlZzZiMGFiN2Vlega1661>
-
-## 作者
-
-![BlueEve](https://github.com/BlueEve04.png)
+<table>
+  <tr>
+    <td width="80" valign="middle">
+      <img src="https://github.com/BlueEve04/fix-miui-bt-bigtiles/raw/main/Mari0us.jpg" width="80" height="80" alt="Mari0us" />
+    </td>
+    <td valign="middle">
+      感谢 <strong>Mari0us</strong> 的反馈与建议：<br/>
+      <a href="https://www.coolapk.com/feed/68806312?s=OTAyYTQwMWIxYTI1MDJlZzZiMGFiN2Vlega1661">https://www.coolapk.com/feed/68806312</a>
+    </td>
+  </tr>
+</table>
 
 **BlueEve** · <https://github.com/BlueEve04>
 
