@@ -56,7 +56,6 @@ HyperOS 3/4 系统界面组件（`miui.systemui.plugin`）的二级详情面板�
   </tr>
 </table>
 
-**BlueEve** · <https://github.com/BlueEve04>
 
 ## 源码
 
