@@ -50,7 +50,7 @@ HyperOS 3/4 系统界面组件（`miui.systemui.plugin`）的二级详情面板�
       <img src="https://github.com/BlueEve04/fix-miui-bt-bigtiles/raw/main/Mari0us.jpg" width="80" height="80" alt="Mari0us" />
     </td>
     <td valign="middle">
-      感谢 <strong>Mari0us</strong> 的反馈与建议：<br/>
+      感谢 <strong>Mari0us</strong> 的方案<br/>
       <a href="https://www.coolapk.com/feed/68806312?s=OTAyYTQwMWIxYTI1MDJlZzZiMGFiN2Vlega1661">https://www.coolapk.com/feed/68806312</a>
     </td>
   </tr>
