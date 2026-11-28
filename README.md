@@ -22,6 +22,7 @@ HyperOS 3/4 系统界面组件（`miui.systemui.plugin`）的二级详情面板�
 
 ## 版本
 
+- 2.0.5（versionCode 12）：开启 R8 混淆 + 资源压缩，APK 从 23.7MB 降到约 2.1MB；移除未使用的 miuix-icons。
 - 2.0.4（versionCode 11）：增加致谢（Mari0us / 酷安贴文）与“隐藏桌面图标”开关。
 - 2.0.3（versionCode 10）：界面增加作者信息（BlueEve + GitHub 主页 + 头像）；图标调整（蓝牙缩小、右下角笔形标记）。
 - 2.0.2（versionCode 9）：包名改为 `io.github.blueeve04.bttilefix`；静态类替换；修复 ART 拒绝加载可写 dex 的问题。
