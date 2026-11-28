@@ -22,9 +22,16 @@ HyperOS 3/4 系统界面组件（`miui.systemui.plugin`）的二级详情面板�
 
 ## 版本
 
+- 2.0.4（versionCode 11）：增加致谢（Mari0us / 酷安贴文）与“隐藏桌面图标”开关。
 - 2.0.3（versionCode 10）：界面增加作者信息（BlueEve + GitHub 主页 + 头像）；图标调整（蓝牙缩小、右下角笔形标记）。
 - 2.0.2（versionCode 9）：包名改为 `io.github.blueeve04.bttilefix`；静态类替换；修复 ART 拒绝加载可写 dex 的问题。
 - 2.0.1（versionCode 8）：静态类替换首次可用版本。
+
+## 致谢
+
+![Mari0us](https://github.com/BlueEve04/fix-miui-bt-bigtiles/raw/main/Mari0us.jpg)
+
+感谢 **Mari0us** 的反馈与建议：<https://www.coolapk.com/feed/68806312?s=OTAyYTQwMWIxYTI1MDJlZzZiMGFiN2Vlega1661>
 
 ## 作者
 
