@@ -22,8 +22,15 @@ HyperOS 3/4 系统界面组件（`miui.systemui.plugin`）的二级详情面板�
 
 ## 版本
 
+- 2.0.3（versionCode 10）：界面增加作者信息（BlueEve + GitHub 主页 + 头像）；图标调整（蓝牙缩小、右下角笔形标记）。
 - 2.0.2（versionCode 9）：包名改为 `io.github.blueeve04.bttilefix`；静态类替换；修复 ART 拒绝加载可写 dex 的问题。
 - 2.0.1（versionCode 8）：静态类替换首次可用版本。
+
+## 作者
+
+![BlueEve](https://github.com/BlueEve04.png)
+
+**BlueEve** · <https://github.com/BlueEve04>
 
 ## 源码
 
